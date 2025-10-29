@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info
+
+# Virtual env
+.venv/
+venv/
+
+# Mac / VSCode
+.DS_Store
+.vscode/
+
+# Data
+**/data/raw/*
+**/data/curated/*
+!**/data/raw/README.md
+!**/data/curated/README.md
+
+# Pytest cache
+.pytest_cache/
